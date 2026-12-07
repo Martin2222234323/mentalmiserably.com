@@ -24,6 +24,9 @@
     .btn-r2 { display: flex; align-items: center; justify-content: center; padding: 12px; color: white; font-weight: bold; font-size: 16px; text-decoration: none; border: 2px solid black; text-shadow: 1px 1px 0px #000; transition: transform 0.1s ease; }
     .btn-r2:active { transform: scale(0.97); }
     .btn-win { background: #00aa00; } .btn-apk { background: #aa00aa; }
+    .other-sites { display: flex; flex-direction: column; gap: 10px; }
+    .other-sites-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .other-sites-links img { height: 45px; display: block; }
     .requirements { font-size: 13px; color: #444; margin-top: 5px; line-height: 1.4; }
     .version-box { font-size: 13px; font-weight: bold; color: #333; }
     .social-box { width: 30%; border: 2px solid black; padding: 15px; display: flex; flex-direction: column; gap: 15px; text-align: center; }
@@ -63,11 +66,13 @@
           <a href="https://cdn.mentalmiserably.com/MentalMiserablyPC.zip" class="btn-r2 btn-win">DESCARGAR PARA PC (.ZIP)</a>
           <a href="https://cdn.mentalmiserably.com/Mental-Miserably.apk" class="btn-r2 btn-apk">DESCARGAR PARA MÓVIL (.APK)</a>
         </div>
-          <div class="other-sites">
-          <p>Queres jugar versiones antiguas o no te sirven las descargas aca? Usa estos mirrors!</p>
-          <a href="https://archive.org/details/mental-miserably" class="other-sites"><img src="../images/availableontheinternetarchive.png" alt="InternetArchive"></a>
-          <a href="https://echotophat.itch.io/mental-miserably" class="other-sites"><img src="../images/availableatitchio.png" alt="ItchIo"></a>
+        <div class="other-sites">
+          <p>¿Querés jugar versiones antiguas o no te sirven las descargas acá? ¡Usá estos mirrors!</p>
+          <div class="other-sites-links">
+            <a href="https://archive.org/details/mental-miserably" target="_blank" rel="noopener noreferrer"><img src="images/availableontheinternetarchive.png" alt="InternetArchive"></a>
+            <a href="https://echotophat.itch.io/mental-miserably" target="_blank" rel="noopener noreferrer"><img src="images/availableatitchio.png" alt="ItchIo"></a>
           </div>
+        </div>
         <div class="requirements">
           <p>• requisitos del sistema (PC): Windows 10/11</p>
           <p>• requisitos del sistema (Móvil): Android 8.0 o superior</p>
@@ -77,9 +82,9 @@
         </div>
       </div>
       <div class="social-box">
-        <a href="https://www.youtube.com/@MentalMiserably" target="_blank" class="social-btn youtube">youtube</a>
-        <a href="https://www.tiktok.com/@echotophat" target="_blank" class="social-btn tiktok">tiktok</a>
-        <a href="https://discord.gg/tDxdAJMf8R" target="_blank" class="social-btn discord">discord</a>
+        <a href="https://www.youtube.com/@MentalMiserably" target="_blank" rel="noopener noreferrer" class="social-btn youtube">youtube</a>
+        <a href="https://www.tiktok.com/@echotophat" target="_blank" rel="noopener noreferrer" class="social-btn tiktok">tiktok</a>
+        <a href="https://discord.gg/tDxdAJMf8R" target="_blank" rel="noopener noreferrer" class="social-btn discord">discord</a>
         <a href="blog.html" class="social-btn blog">blog</a>
         <div class="footer-text">
           <span>im a tuff guy</span>
